@@ -1,3 +1,6 @@
-1.0.1
+1.0.2
 https://raw.githubusercontent.com/Tukhvatullin/robrun-dist2/main/RobRunInternal.dll
-Первый релиз: Лоадер
+Релиз:обновлен лоадер
+https://raw.githubusercontent.com/Tukhvatullin/robrun-dist2/main/builds/orelia-mapper.exe
+https://raw.githubusercontent.com/Tukhvatullin/robrun-dist2/main/builds/orelia-ioctl.sys
+https://raw.githubusercontent.com/Tukhvatullin/robrun-dist2/main/builds/ioctl-injector.exe
